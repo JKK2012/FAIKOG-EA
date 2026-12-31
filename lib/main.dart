@@ -76,7 +76,7 @@ class HomePage extends StatelessWidget {
     return Scaffold(
       body: CustomScrollView(
         slivers: [
-          SliverAppBar(
+         .SliverAppBar(
             expandedHeight: 280,
             pinned: true,
             backgroundColor: const Color(0xFF0A2540),
@@ -118,7 +118,7 @@ class HomePage extends StatelessWidget {
               ),
             ),
           ),
-         .SliverToBoxAdapter(
+          SliverToBoxAdapter(
             child: Padding(
               padding: const EdgeInsets.all(20),
               child: Column(
